@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I'm Shawn (钟民昊) 👋</h2>
+<h2 align="center">Hi, I'm Shawn 👋</h2>
 <p align="center"><b>AI hardware GTM &amp; product.</b> I take AI gadgets apart down to the BLE protocol and firmware, then turn what I learn into products, launches, and stories.</p>
 <p align="center">
   <a href="mailto:shawnzhong9@gmail.com">shawnzhong9@gmail.com</a> ·
@@ -9,7 +9,7 @@
 ---
 
 - 🛠️ **Now:** Co-founder at Everlasting AI (incubated at INNOX Shenzhen) and, part-time, Head of GTM at [CHIU](https://www.chiubalance.com), a bedside sleep companion funded on Kickstarter.
-- 🌏 **Before:** 3 years of global go-to-market at **Anker** and **Shokz** (EU, SEA, LATAM, APAC): launches, pricing, channel margin.
+- 🌏 **Before:** Started as a hardware DQE at **Anker**, then nearly 3 years of global go-to-market at **Anker** and **Shokz** (EU, SEA, LATAM, APAC): launches, pricing, channel margin.
 - 🔍 **On the side:** I write about consumer electronics, from teardowns to earnings reports (Anker, Insta360, UGREEN, Segway-Ninebot...).
 - 💼 **Open to:** AI hardware GTM / product marketing / hardware PM, and hardware-focused venture roles.
 
