@@ -9,7 +9,7 @@
 ---
 
 - 🛠️ **Now:** Co-founder at Everlasting AI (incubated at INNOX Shenzhen) and, part-time, Head of GTM at [CHIU](https://www.chiubalance.com), a bedside sleep companion funded on Kickstarter.
-- 🌏 **Before:** Started as a hardware DQE at **Anker**, then 2 years of global go-to-market at **Anker** and **Shokz** (EU, SEA, LATAM, APAC): launches, pricing, channel margin.
+- 🌏 **Before:** Started as a hardware DQE at **Anker**, then nearly 3 years of global go-to-market at **Anker** and **Shokz** (EU, SEA, LATAM, APAC): launches, pricing, channel margin.
 - 🔍 **On the side:** I write about consumer electronics, from teardowns to earnings reports (Anker, Insta360, UGREEN, Segway-Ninebot...).
 - 💼 **Open to:** AI hardware GTM / product marketing / hardware PM, and hardware-focused venture roles.
 
