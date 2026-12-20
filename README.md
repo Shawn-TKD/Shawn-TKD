@@ -1,6 +1,7 @@
 <h2 align="center">Hi, I'm Shawn 👋</h2>
 <p align="center"><b>AI hardware GTM &amp; product.</b> I take AI gadgets apart down to the BLE protocol and firmware, then turn what I learn into products, launches, and stories.</p>
 <p align="center">
+  <a href="https://shawn-tkd.github.io"><b>Portfolio</b></a> ·
   <a href="mailto:shawnzhong9@gmail.com">shawnzhong9@gmail.com</a> ·
   <a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzg4MjYyMjg4OQ==&action=getalbum&album_id=4406037693063872515">WeChat: 肖恩的部落格 (~12K)</a> ·
   Shenzhen · Open to remote
